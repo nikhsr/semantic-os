@@ -1,0 +1,21 @@
+{
+  "name": "@semantic-os/cli",
+  "version": "0.1.0",
+  "main": "dist/index.js",
+  "bin": {
+    "sos": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@semantic-os/core": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "commander": "^12.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0"
+  }
+}
